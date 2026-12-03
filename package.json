@@ -28,8 +28,8 @@
     "api": "node --env-file-if-exists=.env packages/api/src/server.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
-    "@types/node": "^26.6.6",
+    "@biomejs/biome": "^2.6.9",
+    "@types/node": "^26.6.11",
     "husky": "^9.1.7",
     "typescript": "^7.0.2",
     "@modelcontextprotocol/sdk": "^1.32.2"
